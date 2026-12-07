@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="is-loading">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabarish T — Full-Stack Developer</title>
+  <meta name="description" content="Sabarish T is a full-stack developer from Tamil Nadu, India, building responsive web applications with the MERN stack — React, Node.js, Express and MongoDB." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="canonical" href="https://sabarisht.me/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sabarish T" />
+  <meta property="og:url" content="https://sabarisht.me/" />
+  <meta property="og:title" content="Sabarish T — Full-Stack Developer" />
+  <meta property="og:description" content="Web apps that feel effortless. Full-stack development with the MERN stack, from the first API call to the last pixel." />
+  <meta property="og:image" content="https://sabarisht.me/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sabarish T — Full-Stack Developer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sabarish T — Full-Stack Developer" />
+  <meta name="twitter:description" content="Web apps that feel effortless. Full-stack development with the MERN stack." />
+  <meta name="twitter:image" content="https://sabarisht.me/assets/og.png" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script>
+    try {
+      var saved = localStorage.getItem('st-theme');
+      document.documentElement.dataset.theme = saved || 'dark';
+    } catch (e) {}
+    document.documentElement.classList.add('js');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sabarish T",
+    "jobTitle": "Full-Stack Developer",
+    "email": "mailto:sabarishthangarasr@gmail.com",
+    "url": "https://sabarisht.me/",
+    "address": { "@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kongu Engineering College"
+    },
+    "sameAs": [
+      "https://github.com/sabarish248",
+      "https://www.linkedin.com/in/sabarish248",
+      "https://leetcode.com/u/sabarish248"
+    ],
+    "knowsAbout": ["Full-Stack Development", "React.js", "Node.js", "Express.js", "MongoDB", "JavaScript", "Python", "Machine Learning"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">ST</div>
+      <div class="loader-meta">
+        <span>Full-Stack Developer</span>
+        <span class="loader-count" id="loaderCount">00</span>
+      </div>
+      <div class="loader-line"><span id="loaderBar"></span></div>
+    </div>
+  </div>
+  <noscript>
+    <style>
+      .loader { display: none !important; }
+      html.is-loading { overflow: auto; }
+      .js .title-line > span { transform: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Sabarish T — back to top">
+      <span class="brand-mark">S</span>
+      <span class="brand-text">Sabarish T<em>Full-Stack Developer</em></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="resume-pill" href="assets/Sabarish-T-CV.pdf" download>
+        <span>Résumé</span>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu-top">
+      <span class="menu-label">Menu</span>
+      <button class="menu-close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="menu-nav" aria-label="Mobile">
+      <a href="#about"><span>01</span>About</a>
+      <a href="#work"><span>02</span>Work</a>
+      <a href="#education"><span>03</span>Education</a>
+      <a href="#toolkit"><span>04</span>Toolkit</a>
+      <a href="#contact"><span>05</span>Contact</a>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:sabarishthangarasr@gmail.com">sabarishthangarasr@gmail.com</a>
+      <div class="menu-foot-row">
+        <div class="menu-socials">
+          <a href="https://github.com/sabarish248" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/sabarish248" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/sabarish248" target="_blank" rel="noopener">LeetCode</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-top">
+          <p class="eyebrow"><span class="status-dot"></span>Available for internships &amp; freelance</p>
+          <p class="hero-edition">Portfolio / 2026</p>
+        </div>
+
+        <h1 class="hero-title" aria-label="Web apps that feel effortless.">
+          <span class="title-line"><span>Web apps</span></span>
+          <span class="title-line"><span>that feel</span></span>
+          <span class="title-line title-serif"><span>effortless.</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <div class="hero-intro">
+            <p class="hero-lede" data-reveal>
+              I'm Sabarish — a Computer Science student and full-stack developer from Tamil Nadu. I turn ideas into responsive, reliable web applications, from the first API call to the last pixel.
+            </p>
+            <div class="hero-actions" data-reveal>
+              <a class="btn btn-primary" href="#work">
+                <span>See the work</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="assets/Sabarish-T-CV.pdf" download>
+                <span>Download CV</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-side" data-reveal>
+            <div class="hero-fact">
+              <span>Based in</span>
+              <p>Tamil Nadu, India</p>
+            </div>
+            <div class="hero-fact">
+              <span>Studying</span>
+              <p>B.E. CSE, Kongu Engineering College</p>
+            </div>
+            <div class="hero-fact">
+              <span>Focus</span>
+              <p>MERN · Full-Stack · ML</p>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/sabarish248" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://www.linkedin.com/in/sabarish248" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://leetcode.com/u/sabarish248" target="_blank" rel="noopener">LeetCode</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <a class="scroll-cue" href="#about">
+            <span class="scroll-line" aria-hidden="true"></span>
+            Scroll to explore
+          </a>
+          <div class="hero-badge" aria-label="Open to internships and freelance work">
+            <svg class="badge-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <defs>
+                <path id="badgeCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+              </defs>
+              <text><textPath href="#badgeCircle">OPEN TO INTERNSHIPS · FREELANCE · OPEN TO INTERNSHIPS · FREELANCE · </textPath></text>
+            </svg>
+            <svg class="badge-arrow icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Full-Stack Development <i>✦</i> React.js <i>✦</i> Node.js <i>✦</i> Express <i>✦</i> MongoDB <i>✦</i> JavaScript <i>✦</i> Python <i>✦</i>&nbsp;</span>
+        <span>Full-Stack Development <i>✦</i> React.js <i>✦</i> Node.js <i>✦</i> Express <i>✦</i> MongoDB <i>✦</i> JavaScript <i>✦</i> Python <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(01)</span>
+          <p class="section-label">About me</p>
+          <p class="section-note">Tamil Nadu, working worldwide</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="statement" data-words>I like the part where an idea becomes something you can click, use and trust.</p>
+            <div class="about-body" data-reveal>
+              <p>I'm Sabarish T, a Computer Science and Engineering student at Kongu Engineering College (2024–2028). My focus is full-stack web development with the MERN stack: React on the front, Node and Express behind it, and MongoDB underneath.</p>
+              <p>I care about the details that make software feel effortless — clear interfaces, sensible APIs, and pages that work as well on a phone as they do on a desktop. I'm looking for a Web Developer / Full-Stack Developer opportunity where I can learn from a strong team and ship work that matters.</p>
+            </div>
+            <ul class="about-stats" data-reveal>
+              <li>
+                <span class="stat-value" data-count="8.39" data-decimals="2">8.39</span>
+                <span class="stat-label">CGPA at KEC<em>out of 10</em></span>
+              </li>
+              <li>
+                <span class="stat-value" data-count="3" data-pad="2">03</span>
+                <span class="stat-label">Major projects<em>built end to end</em></span>
+              </li>
+              <li>
+                <span class="stat-value" data-count="2" data-pad="2">02</span>
+                <span class="stat-label">Certifications<em>AI &amp; Salesforce</em></span>
+              </li>
+              <li>
+                <span class="stat-value" data-count="2028">2028</span>
+                <span class="stat-label">Graduating<em>class of</em></span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="profile-card" data-reveal>
+            <div class="profile-card-top">
+              <span>Profile</span>
+              <span>01 / 08</span>
+            </div>
+            <div class="profile-monogram" aria-hidden="true"><span>ST</span></div>
+            <div class="profile-card-body">
+              <p class="profile-name">Sabarish T</p>
+              <p class="profile-role">Full-Stack Developer</p>
+              <dl class="profile-facts">
+                <div><dt>Based</dt><dd>Tamil Nadu, India</dd></div>
+                <div><dt>Studying</dt><dd>B.E. CSE, KEC</dd></div>
+                <div><dt>Graduating</dt><dd>2028</dd></div>
+                <div><dt>Focus</dt><dd>MERN · ML</dd></div>
+              </dl>
+              <a class="text-link" href="mailto:sabarishthangarasr@gmail.com">Let's talk <span class="link-arrow">↗</span></a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(02)</span>
+          <p class="section-label">What I do</p>
+          <p class="section-note">From idea to interface</p>
+        </header>
+
+        <div class="services-intro">
+          <h2 class="display-sm" data-reveal>From the first commit<br />to the final deploy.</h2>
+          <p class="services-note" data-reveal>I work across the stack — the screens people see, the APIs behind them, and the data that keeps everything honest.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal>
+            <span class="service-num">01</span>
+            <div class="service-copy">
+              <h3>Full-Stack Development</h3>
+              <p>End-to-end web applications with the MERN stack, from data models and REST APIs to the screens people actually use.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-num">02</span>
+            <div class="service-copy">
+              <h3>Frontend Engineering</h3>
+              <p>Responsive, accessible React interfaces built with reusable components, considered motion and an eye for the small details.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-num">03</span>
+            <div class="service-copy">
+              <h3>Backend &amp; APIs</h3>
+              <p>Node.js and Express services with authentication, CRUD operations and clean RESTful API design that holds up in production.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-num">04</span>
+            <div class="service-copy">
+              <h3>Databases</h3>
+              <p>MongoDB and MySQL schemas, queries and data flows kept simple, indexed and easy to reason about.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-num">05</span>
+            <div class="service-copy">
+              <h3>Machine Learning</h3>
+              <p>Python-based classification and data analysis, from preprocessing and feature engineering to clear, useful visualisation.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-num">06</span>
+            <div class="service-copy">
+              <h3>Tools &amp; Workflow</h3>
+              <p>Git and GitHub for version control, VS Code as home, and a habit of learning whatever the next problem needs.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section work" id="work">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(03)</span>
+          <p class="section-label">Selected work</p>
+          <p class="section-note">Three builds, three problems</p>
+        </header>
+
+        <div class="work-intro">
+          <h2 class="display-sm" data-reveal>Things I've built.</h2>
+          <p class="work-note" data-reveal>Full-stack platforms, storefronts and a machine-learning system — each one built to make a real task simpler.</p>
+        </div>
+
+        <div class="work-list">
+          <article class="work-item" data-project="tracely">
+            <span class="work-index">01</span>
+            <div class="work-main">
+              <h3>Tracely</h3>
+              <p class="work-sub">Transport Management System</p>
+            </div>
+            <p class="work-desc">A platform for vehicles, drivers, shipments and trips — with assignment workflows, live delivery tracking and an admin dashboard that keeps fleet operations in one place.</p>
+            <ul class="tags work-tags">
+              <li>React.js</li><li>Node.js</li><li>MongoDB</li>
+            </ul>
+            <span class="work-open">Case study <span aria-hidden="true">↗</span></span>
+            <button class="work-hit" type="button" data-dialog="dialog-tracely" aria-label="Open the Tracely case study"></button>
+          </article>
+
+          <article class="work-item" data-project="grocery">
+            <span class="work-index">02</span>
+            <div class="work-main">
+              <h3>Grocery Shopping</h3>
+              <p class="work-sub">MERN Storefront</p>
+            </div>
+            <p class="work-desc">A full-stack shopping application with product search, category filters, a persistent cart and order management — backed by authentication and a clean REST API.</p>
+            <ul class="tags work-tags">
+              <li>MongoDB</li><li>Express.js</li><li>React.js</li>
+            </ul>
+            <span class="work-open">Case study <span aria-hidden="true">↗</span></span>
+            <button class="work-hit" type="button" data-dialog="dialog-grocery" aria-label="Open the Grocery Shopping case study"></button>
+          </article>
+
+          <article class="work-item" data-project="flood">
+            <span class="work-index">03</span>
+            <div class="work-main">
+              <h3>Flood Risk Prediction</h3>
+              <p class="work-sub">Machine Learning System</p>
+            </div>
+            <p class="work-desc">A machine-learning system that classifies flood risk for a location by combining geographical and environmental data, with preprocessing and location-based risk visualisation.</p>
+            <ul class="tags work-tags">
+              <li>Python</li><li>ML</li><li>GIS</li>
+            </ul>
+            <span class="work-open">Case study <span aria-hidden="true">↗</span></span>
+            <button class="work-hit" type="button" data-dialog="dialog-flood" aria-label="Open the Flood Risk Prediction case study"></button>
+          </article>
+        </div>
+
+        <p class="work-foot" data-reveal>Also comfortable with PHP, MySQL and Java — and always adding to the toolkit.</p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education" id="education">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(04)</span>
+          <p class="section-label">Education</p>
+          <p class="section-note">Still learning, always building</p>
+        </header>
+
+        <div class="education-grid">
+          <div class="edu-year" aria-hidden="true">
+            <span class="edu-year-label">Class of</span>
+            <span class="edu-year-value">2028</span>
+          </div>
+
+          <div class="edu-list">
+            <article class="edu-item" data-reveal>
+              <div class="edu-meta"><span>2024 — 2028</span><span>Expected</span></div>
+              <h3>Kongu Engineering College</h3>
+              <p>B.E. Computer Science and Engineering</p>
+              <ul class="tags">
+                <li>CGPA 8.39 / 10</li>
+                <li>Tamil Nadu, India</li>
+              </ul>
+            </article>
+
+            <article class="edu-item" data-reveal>
+              <div class="edu-meta"><span>2024</span><span>Completed</span></div>
+              <h3>Sri Saraswathi Vidhya Mandhir MHSS</h3>
+              <p>Higher Secondary Certificate (HSC) &amp; Secondary School Leaving Certificate (SSLC)</p>
+              <ul class="tags">
+                <li>HSC 77.77%</li>
+                <li>SSLC 75%</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toolkit -->
+    <section class="section toolkit" id="toolkit">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(05)</span>
+          <p class="section-label">Toolkit</p>
+          <p class="section-note">The tools I reach for</p>
+        </header>
+
+        <div class="toolkit-grid">
+          <div class="toolkit-intro" data-reveal>
+            <h2 class="display-sm">A practical<br /><em class="serif">toolkit.</em></h2>
+            <p>Languages, frameworks and habits I use to take an idea from a blank file to something people can use.</p>
+          </div>
+
+          <div class="skill-list">
+            <div class="skill-row" data-reveal>
+              <h3>Languages</h3>
+              <ul class="tags"><li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript (ES6+)</li></ul>
+            </div>
+            <div class="skill-row" data-reveal>
+              <h3>Frontend</h3>
+              <ul class="tags"><li>HTML5</li><li>CSS3</li><li>React.js</li><li>React Hooks</li><li>Responsive Design</li></ul>
+            </div>
+            <div class="skill-row" data-reveal>
+              <h3>Backend</h3>
+              <ul class="tags"><li>Node.js</li><li>Express.js</li><li>PHP</li><li>RESTful APIs</li><li>Authentication</li></ul>
+            </div>
+            <div class="skill-row" data-reveal>
+              <h3>Databases</h3>
+              <ul class="tags"><li>MongoDB</li><li>MySQL</li><li>CRUD Operations</li></ul>
+            </div>
+            <div class="skill-row" data-reveal>
+              <h3>Tools</h3>
+              <ul class="tags"><li>Git</li><li>GitHub</li><li>Visual Studio Code</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(06)</span>
+          <p class="section-label">Certifications</p>
+          <p class="section-note">Learning beyond the syllabus</p>
+        </header>
+
+        <div class="cert-grid">
+          <article class="cert-card" data-reveal>
+            <div class="cert-top"><span>01</span><span>Aug 2026</span></div>
+            <p class="cert-issuer">HCLTech</p>
+            <h3>AI LLM Python Training</h3>
+            <p class="cert-desc">A 45-hour training programme covering Python and the fundamentals of large language models.</p>
+            <div class="cert-foot"><span>45 hours</span><span>Certified</span></div>
+          </article>
+
+          <article class="cert-card" data-reveal>
+            <div class="cert-top"><span>02</span><span>Nov 2026</span></div>
+            <p class="cert-issuer">Salesforce</p>
+            <h3>Salesforce Certified Platform Developer</h3>
+            <p class="cert-desc">Certification covering development on the Salesforce platform and the tools around it.</p>
+            <div class="cert-foot"><span>Platform Developer</span><span>Certified</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond -->
+    <section class="section beyond" id="beyond">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(07)</span>
+          <p class="section-label">Beyond the code</p>
+          <p class="section-note">The person behind the terminal</p>
+        </header>
+
+        <div class="beyond-panel" data-reveal>
+          <div class="beyond-top">
+            <p class="beyond-statement">I'm most at home where design meets logic — turning an idea into a working product, then polishing it until it feels obvious.</p>
+            <div class="beyond-interests">
+              <div class="interest"><span>01</span><p>Full-Stack Web Development</p></div>
+              <div class="interest"><span>02</span><p>Frontend Development</p></div>
+              <div class="interest"><span>03</span><p>Machine Learning</p></div>
+            </div>
+          </div>
+          <div class="beyond-bottom">
+            <span class="beyond-label">How I work</span>
+            <ul class="soft-skills">
+              <li>Problem Solving</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Adaptability</li>
+              <li>Time Management</li>
+              <li>Quick Learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="section-index">(08)</span>
+          <p class="section-label">Contact</p>
+          <p class="section-note">Tamil Nadu, India — UTC+5:30</p>
+        </header>
+
+        <div class="contact-top">
+          <p class="contact-kicker" data-reveal><span class="status-dot"></span>Currently open to opportunities</p>
+          <h2 class="contact-title" data-reveal>Let's build<br /><em>something good.</em></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-main" data-reveal>
+            <a class="contact-email" href="mailto:sabarishthangarasr@gmail.com">
+              <span>sabarishthangarasr@gmail.com</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <button class="copy-btn" id="copyEmail" type="button" data-email="sabarishthangarasr@gmail.com">Copy email</button>
+          </div>
+
+          <div class="contact-details" data-reveal>
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919486337099">+91 94863 37099</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Résumé</span>
+              <a href="assets/Sabarish-T-CV.pdf" download>Sabarish-T-CV.pdf <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Elsewhere</span>
+              <div class="contact-socials">
+                <a href="https://github.com/sabarish248" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/sabarish248" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a href="https://leetcode.com/u/sabarish248" target="_blank" rel="noopener">LeetCode ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="contact-note" data-reveal>I'm open to internships, freelance projects and full-time roles where I can build, learn and ship. The fastest way to reach me is email.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p><span class="status-dot"></span>Available for opportunities</p>
+        <a class="footer-back" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-name" aria-hidden="true">Sabarish T</div>
+      <div class="footer-meta">
+        <p>© 2026 Sabarish T. Designed &amp; built with care.</p>
+        <p class="footer-time">Tamil Nadu, India — <span id="localTime">--:--</span> IST</p>
+        <div class="footer-socials">
+          <a href="https://github.com/sabarish248" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/sabarish248" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/sabarish248" target="_blank" rel="noopener">LeetCode</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick dock -->
+  <nav class="dock" aria-label="Quick navigation">
+    <a class="dock-link" href="#top" data-section="top" aria-label="Back to top">Top</a>
+    <a class="dock-link" href="#about" data-section="about">About</a>
+    <a class="dock-link" href="#work" data-section="work">Work</a>
+    <a class="dock-link" href="#contact" data-section="contact">Contact</a>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button class="dock-btn theme-toggle" type="button" aria-label="Switch theme">
+      <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <a class="dock-btn dock-cv" href="assets/Sabarish-T-CV.pdf" download aria-label="Download résumé">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>
+      <span>CV</span>
+    </a>
+  </nav>
+
+  <!-- Floating project preview -->
+  <div class="work-preview" id="workPreview" aria-hidden="true">
+    <div class="work-preview-inner" id="workPreviewInner"></div>
+  </div>
+
+  <!-- Project dialogs -->
+  <dialog class="project-dialog" id="dialog-tracely" aria-labelledby="tracely-title">
+    <button class="dialog-close" type="button" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="dialog-inner">
+      <div class="dialog-visual" data-visual="tracely" data-label="Fleet dashboard preview"></div>
+      <div class="dialog-content">
+        <p class="dialog-kicker">01 / Full-stack build</p>
+        <h2 id="tracely-title">Tracely</h2>
+        <p class="dialog-sub">Transport Management System</p>
+        <p class="dialog-lede">A web-based transport management system that brings vehicles, drivers, shipments and day-to-day operations into one clear view.</p>
+        <div class="dialog-cols">
+          <div>
+            <h3>What it does</h3>
+            <ul class="dialog-list">
+              <li>Shipment booking with a complete transport workflow</li>
+              <li>Driver and vehicle assignment for each trip</li>
+              <li>Trip management and delivery status tracking</li>
+              <li>An admin dashboard for monitoring fleet activity</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Built with</h3>
+            <ul class="tags">
+              <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>REST APIs</li>
+            </ul>
+            <h3 class="dialog-col-gap">The outcome</h3>
+            <p class="dialog-small">Fleet operations that were once spread across registers and spreadsheets now live in a single, responsive dashboard.</p>
+          </div>
+        </div>
+        <a class="btn btn-primary dialog-cta" href="mailto:sabarishthangarasr@gmail.com?subject=Let%27s%20talk%20about%20Tracely">
+          <span>Ask me about Tracely</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="dialog-grocery" aria-labelledby="grocery-title">
+    <button class="dialog-close" type="button" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="dialog-inner">
+      <div class="dialog-visual" data-visual="grocery" data-label="Storefront preview"></div>
+      <div class="dialog-content">
+        <p class="dialog-kicker">02 / MERN storefront</p>
+        <h2 id="grocery-title">Grocery Shopping</h2>
+        <p class="dialog-sub">Full-stack shopping application</p>
+        <p class="dialog-lede">A complete online grocery experience — browse, search, filter, add to cart and order — built with the MERN stack.</p>
+        <div class="dialog-cols">
+          <div>
+            <h3>What it does</h3>
+            <ul class="dialog-list">
+              <li>Product browsing with search and category filters</li>
+              <li>User authentication and account handling</li>
+              <li>Cart management and a clear checkout flow</li>
+              <li>Order management backed by a REST API</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Built with</h3>
+            <ul class="tags">
+              <li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li><li>REST APIs</li>
+            </ul>
+            <h3 class="dialog-col-gap">The outcome</h3>
+            <p class="dialog-small">A responsive storefront where the frontend and API work together as one simple, predictable flow.</p>
+          </div>
+        </div>
+        <a class="btn btn-primary dialog-cta" href="mailto:sabarishthangarasr@gmail.com?subject=Let%27s%20talk%20about%20the%20Grocery%20app">
+          <span>Ask me about this project</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="project-dialog" id="dialog-flood" aria-labelledby="flood-title">
+    <button class="dialog-close" type="button" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="dialog-inner">
+      <div class="dialog-visual" data-visual="flood" data-label="Risk analysis preview"></div>
+      <div class="dialog-content">
+        <p class="dialog-kicker">03 / Machine learning</p>
+        <h2 id="flood-title">Flood Risk Prediction</h2>
+        <p class="dialog-sub">Location-based risk classification</p>
+        <p class="dialog-lede">A machine-learning system that reads geographical and environmental data to classify flood risk for a specific location.</p>
+        <div class="dialog-cols">
+          <div>
+            <h3>What it does</h3>
+            <ul class="dialog-list">
+              <li>Classifies flood risk levels for geographic locations</li>
+              <li>Combines environmental and location-based data</li>
+              <li>Identifies flood-prone areas through analysis</li>
+              <li>Supports clear, location-aware risk visualisation</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Built with</h3>
+            <ul class="tags">
+              <li>Python</li><li>Machine Learning</li><li>GIS</li><li>Data Analysis</li>
+            </ul>
+            <h3 class="dialog-col-gap">The outcome</h3>
+            <p class="dialog-small">A model pipeline that turns raw environmental data into a risk level people can actually act on.</p>
+          </div>
+        </div>
+        <a class="btn btn-primary dialog-cta" href="mailto:sabarishthangarasr@gmail.com?subject=Let%27s%20talk%20about%20Flood%20Risk%20Prediction">
+          <span>Ask me about this project</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Visual templates -->
+  <template id="visual-tracely">
+    <svg class="mock" viewBox="0 0 800 520" role="img" aria-label="Tracely transport dashboard interface">
+      <defs>
+        <linearGradient id="trArea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6c70ff" stop-opacity=".38"/>
+          <stop offset="1" stop-color="#6c70ff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <rect width="800" height="520" fill="#0c0e13"/>
+      <rect width="180" height="520" fill="#11141b"/>
+      <circle cx="30" cy="34" r="8" fill="#6c70ff"/>
+      <text x="46" y="39" fill="#f4f3ef" font-family="Instrument Sans, Arial, sans-serif" font-size="15" font-weight="600">tracely</text>
+      <rect x="16" y="72" width="148" height="34" rx="8" fill="#6c70ff" opacity=".15"/>
+      <rect x="28" y="84" width="10" height="10" rx="3" fill="#8b8eff"/>
+      <text x="48" y="93" fill="#c9c8ff" font-family="Instrument Sans, Arial, sans-serif" font-size="11">Overview</text>
+      <g fill="#697086" font-family="Instrument Sans, Arial, sans-serif" font-size="11">
+        <rect x="28" y="127" width="10" height="10" rx="3" fill="#3a4052"/><text x="48" y="136">Shipments</text>
+        <rect x="28" y="167" width="10" height="10" rx="3" fill="#3a4052"/><text x="48" y="176">Vehicles</text>
+        <rect x="28" y="207" width="10" height="10" rx="3" fill="#3a4052"/><text x="48" y="216">Drivers</text>
+        <rect x="28" y="247" width="10" height="10" rx="3" fill="#3a4052"/><text x="48" y="256">Trips</text>
+        <rect x="28" y="287" width="10" height="10" rx="3" fill="#3a4052"/><text x="48" y="296">Reports</text>
+      </g>
+      <rect x="16" y="440" width="148" height="56" rx="10" fill="#171b24"/>
+      <circle cx="40" cy="468" r="12" fill="#2b3140"/>
+      <circle cx="40" cy="464" r="4" fill="#6c70ff"/>
+      <text x="60" y="465" fill="#dfe0e8" font-family="Instrument Sans, Arial, sans-serif" font-size="10">Sabarish T</text>
+      <text x="60" y="478" fill="#697086" font-family="Instrument Sans, Arial, sans-serif" font-size="8">Administrator</text>
+
+      <text x="208" y="46" fill="#f4f3ef" font-family="Instrument Sans, Arial, sans-serif" font-size="20" font-weight="600">Fleet overview</text>
+      <text x="208" y="66" fill="#6e7488" font-family="JetBrains Mono, monospace" font-size="8.5" letter-spacing="1.2">ALL OPERATIONS · LIVE</text>
+      <rect x="600" y="28" width="72" height="28" rx="14" fill="#171b24"/>
+      <text x="618" y="46" fill="#b9bcc9" font-family="Instrument Sans, Arial, sans-serif" font-size="9">Export</text>
+      <rect x="680" y="28" width="92" height="28" rx="14" fill="#6c70ff"/>
+      <text x="694" y="46" fill="#fff" font-family="Instrument Sans, Arial, sans-serif" font-size="9">+ Shipment</text>
+
+      <g>
+        <rect x="208" y="86" width="176" height="80" rx="10" fill="#12151d"/>
+        <text x="222" y="106" fill="#6e7488" font-family="Instrument Sans, Arial, sans-serif" font-size="9">Active trips</text>
+        <text x="222" y="138" fill="#f4f3ef" font-family="Instrument Sans, Arial, sans-serif" font-size="24" font-weight="600">24</text>
+        <text x="222" y="154" fill="#57d98b" font-family="Instrument Sans, Arial, sans-serif" font-size="8">↑ 12% this week</text>
+        <rect x="384" y="86" width="176" height="80" rx="10" fill="#12151d"/>
+        <text x="398" y="106" fill="#6e7488" font-family="Instrument Sans, Arial, sans-serif" font-size="9">On-time delivery</text>
+        <text x="398" y="138" fill="#f4f3ef" font-family="Instrument Sans, Arial, sans-serif" font-size="24" font-weight="600">96.4%</text>
+        <text x="398" y="154" fill="#57d98b" font-family="Instrument Sans, Arial, sans-serif" font-size="8">↑ 3.1% this month</text>
+        <rect x="560" y="86" width="212" height="80" rx="10" fill="#12151d"/>
+        <text x="574" y="106" fill="#6e7488" font-family="Instrument Sans, Arial, sans-serif" font-size="9">Fleet availability</text>
+        <text x="574" y="138" fill="#f4f3ef" font-family="Instrument Sans, Arial, sans-serif" font-size="24" font-weight="600">18 / 22</text>
+        <text x="574" y="154" fill="#8b8eff" font-family="Instrument Sans, Arial, sans-serif" font-size="8">4 in maintenance</text>
+      </g>
+
+      <rect x="208" y="182" width="356" height="206" rx="10" fill="#12151d"/>
+      <text x="222" y="204" fill="#dfe0e8" font-family="Instrument Sans, Arial, sans-serif" font-size="11" font-weight="500">Shipments this month</text>
+      <text x="222" y="218" fill="#6e7488" font-family="Instrument Sans, Arial, sans-serif" font-size="8">Booked vs. delivered</text>
+      <g stroke="#222734" stroke-width="1">
+        <path d="M222 248h328M222 280h328M222 312h328M222 344h328"/>
+      </g>
+      <path d="M222 340 L268 326 L314 332 L360 300 L406 308 L452 272 L498 280 L550 240 L550 358 L222 358 Z" fill="url(#trArea)"/>
+      <path d="M222 340 L268 326 L314 332 L360 300 L406 308 L452 272 L498 280 L550 240" fill="none" stroke="#6c70ff" stroke-width="2"/>
+      <path d="M222 350 L268 342 L314 344 L360 328 L406 334 L452 314 L498 318 L550 296" fill="none" stroke="#3f4658" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <g fill="#6c70ff"><circle cx="360" cy="300" r="3.5"/><circle cx="452" cy="272" r="3.5"/><circle cx="550" cy="240" r="3.5"/></g>
+      <g fill="#6e7488" font-family="JetBrains Mono, monospace" font-size="7"><text x="222" y="378">01</text><text x="330" y="378">08</text><text x="438" y="378">15</text><text x="546" y="378">22</text></g>
+
+      <rect x="578" y="182" width="194" height="206" rx="10" fill="#12151d"/>
+      <text x="592" y="204" fill="#dfe0e8" font-family="Instrument Sans, Arial, sans-serif" font-size="11" font-weight="500">Live routes</text>
+      <g stroke="#1f2735" stroke-width="1" fill="none">
+        <path d="M590 236h168M590 270h168M590 304h168M590 338h168M620 226v148M660 226v148M700 226v148M740 226v148"/>
+        <path d="M592 320c30-26 54 12 84-18s46 6 78-22" stroke="#33405a"/>
+      </g>
+      <path d="M600 330C620 310 626 292 650 296s30 24 48 8 24-34 42-30" fill="none" stroke="#6c70ff" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="600" cy="330" r="8" fill="#6c70ff" opacity=".22"/>
+      <circle cx="600" cy="330" r="3.5" fill="#8b8eff"/>
+      <circle cx="740" cy="274" r="8" fill="#57d98b" opacity=".2"/>
+      <circle cx="740" cy="274" r="3.5" fill="#57d98b"/>
+      <rect x="592" y="354" width="166" height="22" rx="6" fill="#171b24"/>
+      <text x="602" y="369" fill="#8c92a3" font-family="Instrument Sans, Arial, sans-serif" font-size="8">12 vehicles on the road</text>
+
+      <rect x="208" y="402" width="564" height="96" rx="10" fill="#12151d"/>
+      <g font-family="Instrument Sans, Arial, sans-serif">
+        <text x="222" y="422" fill="#6e7488" font-size="8">SHIPMENT</text>
+        <text x="380" y="422" fill="#6e7488" font-size="8">ROUTE</text>
+        <text x="560" y="422" fill="#6e7488" font-size="8">DRIVER</text>
+        <text x="676" y="422" fill="#6e7488" font-size="8">STATUS</text>
+        <text x="222" y="446" fill="#dfe0e8" font-size="9">TRC-2481</text>
+        <text x="380" y="446" fill="#9aa0b2" font-size="9">Chennai → Coimbatore</text>
+        <text x="560" y="446" fill="#9aa0b2" font-size="9">R. Kumar</text>
+        <rect x="676" y="436" width="58" height="16" rx="8" fill="#57d98b" opacity=".14"/>
+        <text x="688" y="447" fill="#57d98b" font-size="8">On route</text>
+        <text x="222" y="474" fill="#dfe0e8" font-size="9">TRC-2479</text>
+        <text x="380" y="474" fill="#9aa0b2" font-size="9">Erode → Salem</text>
+        <text x="560" y="474" fill="#9aa0b2" font-size="9">S. Priya</text>
+        <rect x="676" y="464" width="58" height="16" rx="8" fill="#6c70ff" opacity=".16"/>
+        <text x="688" y="475" fill="#a9abff" font-size="8">Loading</text>
+      </g>
+    </svg>
+  </template>
+
+  <template id="visual-grocery">
+    <svg class="mock" viewBox="0 0 800 520" role="img" aria-label="Grocery storefront interface">
+      <rect width="800" height="520" fill="#f7f4ec"/>
+      <rect width="800" height="64" fill="#fffdf8"/>
+      <circle cx="48" cy="32" r="10" fill="#3e7c4f"/>
+      <text x="64" y="38" fill="#1c2a20" font-family="Instrument Sans, Arial, sans-serif" font-size="17" font-weight="600">fresh.</text>
+      <rect x="184" y="18" width="300" height="30" rx="15" fill="#f0ece2"/>
+      <circle cx="202" cy="33" r="5" fill="none" stroke="#8c9488" stroke-width="1.5"/>
+      <path d="M206 37l4 4" stroke="#8c9488" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="218" y="37" fill="#8c9488" font-family="Instrument Sans, Arial, sans-serif" font-size="10">Search for fruits, vegetables, dairy…</text>
+      <path d="M680 22h14l4 20h-22z" fill="none" stroke="#1c2a20" stroke-width="1.6"/>
+      <path d="M684 22c0-5 6-5 6 0" fill="none" stroke="#1c2a20" stroke-width="1.6"/>
+      <circle cx="706" cy="22" r="8" fill="#3e7c4f"/>
+      <text x="703" y="25" fill="#fff" font-family="Instrument Sans, Arial, sans-serif" font-size="8">2</text>
+      <text x="728" y="36" fill="#5c665c" font-family="Instrument Sans, Arial, sans-serif" font-size="10">Account</text>
+
+      <rect x="40" y="88" width="720" height="140" rx="16" fill="#dfead8"/>
+      <circle cx="648" cy="170" r="56" fill="#c9dcbd"/>
+      <circle cx="704" cy="144" r="34" fill="#eed9b7"/>
+      <circle cx="640" cy="120" r="26" fill="#e9b9a5"/>
+      <circle cx="680" cy="196" r="22" fill="#f2c75c"/>
+      <text x="72" y="128" fill="#27402d" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.6">FRESH THIS WEEK</text>
+      <text x="72" y="164" fill="#1c2a20" font-family="Instrument Sans, Arial, sans-serif" font-size="28" font-weight="600">Fresh picks,</text>
+      <text x="72" y="194" fill="#1c2a20" font-family="Instrument Serif, Georgia, serif" font-size="28" font-style="italic">delivered daily.</text>
+      <rect x="72" y="206" width="112" height="12" rx="6" fill="#3e7c4f" opacity=".18"/>
+      <rect x="40" y="248" width="720" height="36" rx="18" fill="#fffdf8"/>
+      <g font-family="Instrument Sans, Arial, sans-serif" font-size="10" fill="#5c665c">
+        <rect x="52" y="256" width="64" height="20" rx="10" fill="#3e7c4f"/><text x="66" y="270" fill="#fff">All</text>
+        <text x="140" y="270">Fruits</text><text x="204" y="270">Vegetables</text><text x="296" y="270">Dairy</text><text x="360" y="270">Bakery</text><text x="430" y="270">Pantry</text>
+      </g>
+
+      <g font-family="Instrument Sans, Arial, sans-serif">
+        <g>
+          <rect x="40" y="302" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <circle cx="82" cy="348" r="24" fill="#e9a45b"/>
+          <path d="M82 330c-8-10 4-18 10-14" fill="none" stroke="#4f7c4f" stroke-width="2"/>
+          <text x="120" y="336" fill="#1c2a20" font-size="11" font-weight="500">Oranges</text>
+          <text x="120" y="352" fill="#8c9488" font-size="9">1 kg · local</text>
+          <text x="120" y="376" fill="#3e7c4f" font-size="12" font-weight="600">₹80</text>
+          <circle cx="240" cy="372" r="10" fill="#eef3e9"/><path d="M236 372h8M240 368v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="288" y="302" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <circle cx="330" cy="348" r="24" fill="#c6d96e"/>
+          <path d="M330 326c-2-8 6-12 12-10" fill="none" stroke="#4f7c4f" stroke-width="2"/>
+          <text x="368" y="336" fill="#1c2a20" font-size="11" font-weight="500">Green apples</text>
+          <text x="368" y="352" fill="#8c9488" font-size="9">500 g · farm</text>
+          <text x="368" y="376" fill="#3e7c4f" font-size="12" font-weight="600">₹120</text>
+          <circle cx="488" cy="372" r="10" fill="#eef3e9"/><path d="M484 372h8M488 368v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="536" y="302" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <circle cx="578" cy="348" r="24" fill="#e88a7c"/>
+          <path d="M578 326c-4-8 4-12 10-10" fill="none" stroke="#4f7c4f" stroke-width="2"/>
+          <text x="616" y="336" fill="#1c2a20" font-size="11" font-weight="500">Tomatoes</text>
+          <text x="616" y="352" fill="#8c9488" font-size="9">1 kg · ripe</text>
+          <text x="616" y="376" fill="#3e7c4f" font-size="12" font-weight="600">₹45</text>
+          <circle cx="736" cy="372" r="10" fill="#eef3e9"/><path d="M732 372h8M736 368v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="40" y="408" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <rect x="68" y="428" width="26" height="42" rx="4" fill="#f5f1e4" stroke="#ded8c8"/>
+          <rect x="68" y="428" width="26" height="12" rx="4" fill="#8fb7d6"/>
+          <text x="120" y="442" fill="#1c2a20" font-size="11" font-weight="500">Whole milk</text>
+          <text x="120" y="458" fill="#8c9488" font-size="9">1 L · chilled</text>
+          <text x="120" y="482" fill="#3e7c4f" font-size="12" font-weight="600">₹65</text>
+          <circle cx="240" cy="478" r="10" fill="#eef3e9"/><path d="M236 478h8M240 474v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="288" y="408" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <path d="M316 442c0-10 8-18 18-18h10v42h-28z" fill="#d9a86c"/>
+          <path d="M323 430c4-7 12-8 16-4" fill="none" stroke="#8a5a2b" stroke-width="2"/>
+          <text x="368" y="442" fill="#1c2a20" font-size="11" font-weight="500">Sourdough</text>
+          <text x="368" y="458" fill="#8c9488" font-size="9">400 g · baked today</text>
+          <text x="368" y="482" fill="#3e7c4f" font-size="12" font-weight="600">₹150</text>
+          <circle cx="488" cy="478" r="10" fill="#eef3e9"/><path d="M484 478h8M488 474v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+        <g>
+          <rect x="536" y="408" width="224" height="92" rx="12" fill="#fffdf8"/>
+          <circle cx="566" cy="452" r="8" fill="#f2c75c"/><circle cx="582" cy="442" r="8" fill="#f2c75c"/><circle cx="584" cy="460" r="8" fill="#f2c75c"/>
+          <text x="610" y="442" fill="#1c2a20" font-size="11" font-weight="500">Bananas</text>
+          <text x="610" y="458" fill="#8c9488" font-size="9">6 pcs · ripe</text>
+          <text x="610" y="482" fill="#3e7c4f" font-size="12" font-weight="600">₹50</text>
+          <circle cx="736" cy="478" r="10" fill="#eef3e9"/><path d="M732 478h8M736 474v8" stroke="#3e7c4f" stroke-width="1.2"/>
+        </g>
+      </g>
+    </svg>
+  </template>
+
+  <template id="visual-flood">
+    <svg class="mock" viewBox="0 0 800 520" role="img" aria-label="Flood risk assessment map interface">
+      <defs>
+        <radialGradient id="flHot" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ff7a59" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ff7a59" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="flPanel" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#101b2c"/>
+          <stop offset="1" stop-color="#0b1320"/>
+        </linearGradient>
+      </defs>
+      <rect width="800" height="520" fill="#08111e"/>
+      <g stroke="#14243a" stroke-width="1" fill="none" opacity=".9">
+        <path d="M-20 90c120-40 220 30 340-4s250-18 500 10"/>
+        <path d="M-30 150c130-40 230 40 350 0s260-8 520 26"/>
+        <path d="M-40 215c140-36 240 44 360 4s270-2 520 36"/>
+        <path d="M-30 285c150-30 240 48 370 10s260 6 500 40"/>
+        <path d="M-40 355c150-26 250 40 380 12s250 10 500 34"/>
+        <path d="M-30 430c150-20 250 34 380 18s250 14 480 22"/>
+        <path d="M80-20c40 120-20 210 20 320s-10 190 10 250"/>
+        <path d="M200-20c20 130-40 220 0 330s-20 180 0 240"/>
+        <path d="M330-20c-30 140 40 230 0 340s20 170 0 230"/>
+        <path d="M470-20c30 120-30 220 10 330s-10 180 10 240"/>
+        <path d="M610-20c-20 130 40 210 0 330s20 180 0 250"/>
+      </g>
+      <path d="M300-20c40 100-30 160 20 250s-20 180 30 320" fill="none" stroke="#1e4d72" stroke-width="7" opacity=".55"/>
+      <path d="M300-20c40 100-30 160 20 250s-20 180 30 320" fill="none" stroke="#2a6b9c" stroke-width="2.5" opacity=".8"/>
+      <path d="M330-20c20 90-20 150 30 240s-10 190 30 310" fill="none" stroke="#123a58" stroke-width="2" opacity=".6"/>
+
+      <g opacity=".85">
+        <circle cx="392" cy="246" r="66" fill="url(#flHot)"/>
+        <circle cx="392" cy="246" r="30" fill="#ff7a59" opacity=".16"/>
+        <circle cx="392" cy="246" r="15" fill="#ff7a59" opacity=".28"/>
+        <circle cx="392" cy="246" r="4.5" fill="#ff9b7d"/>
+        <circle cx="392" cy="246" r="22" fill="none" stroke="#ff7a59" stroke-width="1" opacity=".7"/>
+        <circle cx="480" cy="340" r="46" fill="url(#flHot)" opacity=".7"/>
+        <circle cx="480" cy="340" r="4" fill="#ffb066"/>
+        <circle cx="250" cy="180" r="42" fill="#f2c75c" opacity=".07"/>
+        <circle cx="250" cy="180" r="3.5" fill="#f2c75c"/>
+      </g>
+
+      <g font-family="Instrument Sans, Arial, sans-serif">
+        <rect x="40" y="40" width="250" height="440" rx="14" fill="url(#flPanel)" stroke="#1c2c43"/>
+        <text x="60" y="70" fill="#5e7796" font-family="JetBrains Mono, monospace" font-size="8" letter-spacing="1.4">FLOOD RISK ASSESSMENT</text>
+        <text x="60" y="98" fill="#f0f4f8" font-size="17" font-weight="600">Cauvery basin</text>
+        <text x="60" y="116" fill="#7e95ad" font-size="9">Tamil Nadu, India · 11.01° N, 78.34° E</text>
+        <rect x="60" y="136" width="210" height="112" rx="10" fill="#0c1624"/>
+        <text x="74" y="158" fill="#7e95ad" font-size="9">Predicted risk level</text>
+        <text x="74" y="204" fill="#ff8b6c" font-size="46" font-weight="600">High</text>
+        <text x="74" y="226" fill="#ffb39f" font-family="JetBrains Mono, monospace" font-size="9">72 / 100 · confidence 91%</text>
+        <rect x="74" y="234" width="182" height="4" rx="2" fill="#243246"/>
+        <rect x="74" y="234" width="131" height="4" rx="2" fill="#ff7a59"/>
+
+        <text x="60" y="282" fill="#8fa5ba" font-size="9">Contributing factors</text>
+        <g fill="#7e95ad" font-size="9">
+          <text x="60" y="306">Rainfall intensity</text><text x="236" y="306" fill="#f0f4f8" text-anchor="end">High</text>
+          <rect x="60" y="314" width="210" height="3" rx="1.5" fill="#1b2a3e"/><rect x="60" y="314" width="182" height="3" rx="1.5" fill="#ff9b7d"/>
+          <text x="60" y="338">Elevation</text><text x="236" y="338" fill="#f0f4f8" text-anchor="end">Low</text>
+          <rect x="60" y="346" width="210" height="3" rx="1.5" fill="#1b2a3e"/><rect x="60" y="346" width="160" height="3" rx="1.5" fill="#f2c75c"/>
+          <text x="60" y="370">River proximity</text><text x="236" y="370" fill="#f0f4f8" text-anchor="end">Near</text>
+          <rect x="60" y="378" width="210" height="3" rx="1.5" fill="#1b2a3e"/><rect x="60" y="378" width="192" height="3" rx="1.5" fill="#ff7a59"/>
+          <text x="60" y="402">Drainage capacity</text><text x="236" y="402" fill="#f0f4f8" text-anchor="end">Moderate</text>
+          <rect x="60" y="410" width="210" height="3" rx="1.5" fill="#1b2a3e"/><rect x="60" y="410" width="124" height="3" rx="1.5" fill="#f2c75c"/>
+        </g>
+        <g font-size="8">
+          <circle cx="68" cy="444" r="4" fill="#ff7a59"/><text x="78" y="447" fill="#7e95ad">High risk</text>
+          <circle cx="136" cy="444" r="4" fill="#f2c75c"/><text x="146" y="447" fill="#7e95ad">Moderate</text>
+          <circle cx="214" cy="444" r="4" fill="#57d98b"/><text x="224" y="447" fill="#7e95ad">Low</text>
+        </g>
+      </g>
+
+      <g font-family="Instrument Sans, Arial, sans-serif">
+        <rect x="334" y="40" width="426" height="36" rx="18" fill="#0d1826" stroke="#1c2c43"/>
+        <circle cx="354" cy="58" r="4" fill="#57d98b"/>
+        <text x="366" y="62" fill="#8fa5ba" font-size="9">Live environmental data · updated 2 min ago</text>
+        <rect x="666" y="48" width="76" height="20" rx="10" fill="#162235"/>
+        <text x="680" y="61" fill="#a9bacb" font-size="8">Analyse</text>
+        <rect x="604" y="432" width="156" height="48" rx="10" fill="#0d1826" stroke="#1c2c43"/>
+        <text x="618" y="451" fill="#5e7796" font-family="JetBrains Mono, monospace" font-size="7" letter-spacing="1">WATER LEVEL</text>
+        <text x="618" y="469" fill="#f0f4f8" font-size="15" font-weight="600">4.2 m</text>
+        <text x="676" y="469" fill="#ff8b6c" font-size="8">+0.8 today</text>
+        <rect x="432" y="432" width="156" height="48" rx="10" fill="#0d1826" stroke="#1c2c43"/>
+        <text x="446" y="451" fill="#5e7796" font-family="JetBrains Mono, monospace" font-size="7" letter-spacing="1">RAINFALL · 24H</text>
+        <text x="446" y="469" fill="#f0f4f8" font-size="15" font-weight="600">92 mm</text>
+        <text x="518" y="469" fill="#f2c75c" font-size="8">Heavy</text>
+      </g>
+    </svg>
+  </template>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
